@@ -1,0 +1,26 @@
+{
+  "rules": {
+    "payments": {
+      "$transactionId": {
+        ".read": true,
+        ".write": true
+      }
+    },
+    "lockControl": {
+      "$cartId": {
+        ".read": true,
+        ".write": true,
+        "command": {
+          ".validate": "newData.isString() && (newData.val() === 'lock' || newData.val() === 'unlock')"
+        },
+        "status": {
+          ".validate": "newData.isString() && (newData.val() === 'pending' || newData.val() === 'completed')"
+        },
+        "executed": {
+          ".validate": "newData.isBoolean()"
+        }
+      }
+    }
+  }
+}
+
