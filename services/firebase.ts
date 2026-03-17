@@ -4,13 +4,6 @@ import { addDoc, collection, getFirestore } from 'firebase/firestore';
 
 // Firebase configuration - Replace with your actual Firebase config
 const firebaseConfig = {
-  apiKey: "AIzaSyAmxaaJQMT_orMv_UmcV83ZZ0_nsNibCis",
-  authDomain: "webapp-d9035.firebaseapp.com",
-  projectId: "webapp-d9035",
-  storageBucket: "webapp-d9035.firebasestorage.app",
-  messagingSenderId: "589836440804",
-  appId: "1:589836440804:web:ea0ddd81770a5637b988f1",
-  databaseURL: "https://webapp-d9035-default-rtdb.firebaseio.com/" // Realtime Database URL
 };
 
 // Initialize Firebase
